@@ -1,0 +1,807 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kaspi_catalog date="2026-11-27 18:15" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
+  <company>MyStore</company>
+  <merchantid>30490520</merchantid>
+  <offers>
+    <offer sku="58007583_черный_0">
+      <model>Сумка через плечо кросс-боди кожаная вечерняя</model>
+      <brand>YuNyashkaBags</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>23222</price>
+    </offer>
+    <offer sku="114002639_черный_0">
+      <model>Сумка клатч маленькая кожаная</model>
+      <brand>AM.HOODIES</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>10346</price>
+    </offer>
+    <offer sku="140007452_черный_0">
+      <model>Сумка спортивная маленькая для фитнеса и тренировок черная</model>
+      <brand>Barder</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>11383</price>
+    </offer>
+    <offer sku="140008691_белый, черный_0">
+      <model>Сумка спортивная маленькая для фитнеса и тренировок черная</model>
+      <brand>Barder</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>11383</price>
+    </offer>
+    <offer sku="142008279_черный_0">
+      <model>Сумка большая через плечо кросс боди</model>
+      <brand>JOHN LOCKE</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29566</price>
+    </offer>
+    <offer sku="206005583_черный_0">
+      <model>Сумка через плечо маленькая кросс-боди</model>
+      <brand>Paul Finch</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>16411</price>
+    </offer>
+    <offer sku="222000482_черный_0">
+      <model>Сумка через плечо средняя повседневная для офиса</model>
+      <brand>FULIN</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>28540</price>
+    </offer>
+    <offer sku="246010054_черный_0">
+      <model>Сумка кросс боди через плечо мягкая</model>
+      <brand>RanRay</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>19354</price>
+    </offer>
+    <offer sku="346001148_черный_0">
+      <model>Сумка из натуральной кожи А4</model>
+      <brand>Alleta Brunio</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>101931</price>
+    </offer>
+    <offer sku="352026168_серый_0">
+      <model>Сумка большая через плечо</model>
+      <brand>Nasib</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>28752</price>
+    </offer>
+    <offer sku="352026170_коричневый_0">
+      <model>Сумка большая через плечо</model>
+      <brand>Nasib</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>28752</price>
+    </offer>
+    <offer sku="388018401_Не указан_0">
+      <model>Сумка женская через плечо вместительная из 4 предметов</model>
+      <brand>VODIU</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>11204</price>
+    </offer>
+    <offer sku="430016848_Не указан_0">
+      <model>Сумка женская через плечо маленькая экокожа longchamp</model>
+      <brand>VODIU</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>9030</price>
+    </offer>
+    <offer sku="430016849_Не указан_0">
+      <model>Сумка женская через плечо маленькая экокожа longchamp</model>
+      <brand>VODIU</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>9030</price>
+    </offer>
+    <offer sku="472004898_черный_0">
+      <model>Сумка большая тоут а4</model>
+      <brand>SOMO</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29098</price>
+    </offer>
+    <offer sku="496007029_черный_0">
+      <model>Сумка большая через плечо а5</model>
+      <brand>heybags</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>22788</price>
+    </offer>
+    <offer sku="572001307_Не указан_0">
+      <model>Сумка женская кросс-боди из экокожи 3 отделения молния</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>23746</price>
+    </offer>
+    <offer sku="576003141_коричневый_0">
+      <model>Сумка из натуральной замши с ворсом принт коровы</model>
+      <brand>PAPRIKABI</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>176036</price>
+    </offer>
+    <offer sku="626000711_черный_0">
+      <model>Сумка Costa</model>
+      <brand>Dizzolino</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>19220</price>
+    </offer>
+    <offer sku="634104589_коричневый_0">
+      <model>Сумка из натуральной кожи формат А5</model>
+      <brand>Pelloro</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>96981</price>
+    </offer>
+    <offer sku="664009224_коричневый_0">
+      <model>Сумка из натуральной кожи</model>
+      <brand>Barsalini Land</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>59444</price>
+    </offer>
+    <offer sku="664009225_красный_0">
+      <model>Сумка из натуральной кожи</model>
+      <brand>Barsalini Land</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>59444</price>
+    </offer>
+    <offer sku="744006550_синий, оранжевый, черный_0">
+      <model>Сумка через плечо кожаная тоут классика средняя</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>18574</price>
+    </offer>
+    <offer sku="766001970_черный_0">
+      <model>Сумка через плечо большая модная кросс-боди на учебу</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>15095</price>
+    </offer>
+    <offer sku="792000091_зеленый_0">
+      <model>Сумка через плечо, маленькая квадратная сумка, женская, из и…</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>10992</price>
+    </offer>
+    <offer sku="792000093_черный_0">
+      <model>Сумка через плечо, маленькая квадратная сумка, искусственная…</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>10970</price>
+    </offer>
+    <offer sku="792000095_бежевый_0">
+      <model>Сумка через плечо, маленькая квадратная сумка, женская, из и…</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>10870</price>
+    </offer>
+    <offer sku="862012381_черный_0">
+      <model>Сумка женская через плечо натуральная кожа большая кожаная</model>
+      <brand>MATASSA</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>133281</price>
+    </offer>
+    <offer sku="916000834_бежевый_0">
+      <model>Сумка экокожа через плечо кросс-боди</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>34839</price>
+    </offer>
+    <offer sku="922000554_черный_0">
+      <model>Сумка брендовая</model>
+      <brand>WOWсумка</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>178466</price>
+    </offer>
+    <offer sku="1044002094_черный_0">
+      <model>Модная женская сумочка</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>11427</price>
+    </offer>
+    <offer sku="1044004068_бежевый_0">
+      <model>Женская сумка через плечо на цепочке</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>11071</price>
+    </offer>
+    <offer sku="1094001420_черный_0">
+      <model>Маленькая сумка кроссбоди с цепочкой</model>
+      <brand>TUA Timeless accessories</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>28384</price>
+    </offer>
+    <offer sku="1126001005_черный_0">
+      <model>сумка на плечо черный23*11*18cm</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>13947</price>
+    </offer>
+    <offer sku="1136003074_черный_0">
+      <model>Сумка черная, женская на плечо</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>9755</price>
+    </offer>
+    <offer sku="1214003146_черный_0">
+      <model>Сумка на плечо кросс-боди</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>7737</price>
+    </offer>
+    <offer sku="1214003147_коричневый_0">
+      <model>Сумка на плечо кросс-боди</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>7737</price>
+    </offer>
+    <offer sku="1270011835_черный_0">
+      <model>Компактная сумка кроссбоди много отделений декор брелок</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>16020</price>
+    </offer>
+    <offer sku="1316001178_синий_0">
+      <model>Сумка женская</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>21885</price>
+    </offer>
+    <offer sku="1366000327_Не указан_0">
+      <model>Женская сумка на плечо из экокожи</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>22810</price>
+    </offer>
+    <offer sku="1434001798_черный_0">
+      <model>Сумка кросс-боди из натуральной кожи</model>
+      <brand>AFINA</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>153605</price>
+    </offer>
+    <offer sku="1492004441_черный_0">
+      <model>Сумка маленькая через плечо</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>8529</price>
+    </offer>
+    <offer sku="1502003702_черный_0">
+      <model>Сумка Тоут через плечо большая А4</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>27169</price>
+    </offer>
+    <offer sku="1502014143_Не указан_0">
+      <model>Сумка женская премиум-класса кожаная классический дизайн</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>17949</price>
+    </offer>
+    <offer sku="1508002627_черный_0">
+      <model>Кросс-боди сумка с ручкой черная маленькая</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>21795</price>
+    </offer>
+    <offer sku="1508010906_Не указан_0">
+      <model>Cумка через плечо сумка кросс-боди</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>14794</price>
+    </offer>
+    <offer sku="1514002179_черный_A">
+      <model>Черная женская сумка через плечо Black</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>13445</price>
+    </offer>
+    <offer sku="1528005508_Не указан_0">
+      <model>Сумка женская на плечо багет из экокожи, формат А4</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>15731</price>
+    </offer>
+    <offer sku="1552008210_черный_0">
+      <model>Cумка через плечо маленькая кросс-боди</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>13100</price>
+    </offer>
+    <offer sku="1558006980_коричневый_0">
+      <model>Женская Сумка Коричневая Экокожа</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>15251</price>
+    </offer>
+    <offer sku="1584000436_черный_0">
+      <model>Сумка женская через плечо маленькая</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>16522</price>
+    </offer>
+    <offer sku="1584000438_коричневый_0">
+      <model>Сумка женская через плечо маленькая</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>16522</price>
+    </offer>
+    <offer sku="1584000440_синий_0">
+      <model>Сумка женская через плечо маленькая</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>16522</price>
+    </offer>
+    <offer sku="1718001354_Не указан_0">
+      <model>Женская сумка кросс-боди из экокожи чёрная</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>16678</price>
+    </offer>
+    <offer sku="1720000510_серый_0">
+      <model>Сумка большая</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>26935</price>
+    </offer>
+    <offer sku="1782003380_черный_C">
+      <model>Популярная сумка через плечо большой вместимости. Высококаче</model>
+      <brand>YYW</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>30558</price>
+    </offer>
+    <offer sku="1840002945_красный_0">
+      <model>Женская сумка тоут из искусственной кожи</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>28206</price>
+    </offer>
+    <offer sku="1856002150_коричневый_0">
+      <model>Сумка женская большая из экокожи, рыже-коричневая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>31261</price>
+    </offer>
+    <offer sku="1856002522_черный_0">
+      <model>Сумка женская через плечо из экокожи, черная</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29042</price>
+    </offer>
+    <offer sku="1856004316_зеленый_0">
+      <model>Сумка женская из PU с ремнём через плечо, хаки, с кошельком</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>31261</price>
+    </offer>
+    <offer sku="1856004317_зеленый_0">
+      <model>Сумка женская, зеленая, с кошельком</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>31261</price>
+    </offer>
+    <offer sku="1856004319_желтый_0">
+      <model>Сумка женская, желтая, с кошельком</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>31261</price>
+    </offer>
+    <offer sku="1856004494_белый_0">
+      <model>Сумка женская из экокожи, белая, с кошельком, с кардхолдером</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>30915</price>
+    </offer>
+    <offer sku="1856004496_бежевый_0">
+      <model>Сумка женская, бежевая, с кошельком, с кардхолдером</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>30915</price>
+    </offer>
+    <offer sku="1856004497_серый_0">
+      <model>Сумка женская из экокожи, серая, с кошельком, с кардхолдером</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>30915</price>
+    </offer>
+    <offer sku="1856005238_белый_0">
+      <model>Сумка женская с вышивкой, белая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29388</price>
+    </offer>
+    <offer sku="1856005239_коричневый_0">
+      <model>Сумка женская с вышивкой, желто-коричневая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29388</price>
+    </offer>
+    <offer sku="1856005240_красный_0">
+      <model>Сумка женская с вышивкой, бордовая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29388</price>
+    </offer>
+    <offer sku="1856005313_серый_0">
+      <model>Сумка женская средняя, темно-серая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29811</price>
+    </offer>
+    <offer sku="1856005314_белый_0">
+      <model>Сумка женская средняя, белая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29811</price>
+    </offer>
+    <offer sku="1856005315_черный_0">
+      <model>Сумка женская средняя, черная</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29811</price>
+    </offer>
+    <offer sku="1856005317_серый_0">
+      <model>Сумка женская средняя, серая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29811</price>
+    </offer>
+    <offer sku="1856005318_коричневый_0">
+      <model>Сумка женская средняя, жёлто-коричневая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29811</price>
+    </offer>
+    <offer sku="1856005320_бежевый_0">
+      <model>Сумка женская средняя, бежевая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>29811</price>
+    </offer>
+    <offer sku="1860001522_черный_0">
+      <model>Сумка женская средняя через плечо и в руке, черная</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>26868</price>
+    </offer>
+    <offer sku="1860001523_коричневый_0">
+      <model>Сумка женская средняя через плечо и в руке, коричневая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>26868</price>
+    </offer>
+    <offer sku="1860001524_серый_0">
+      <model>Сумка женская средняя через плечо и в руке, серая</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>26868</price>
+    </offer>
+    <offer sku="1860001526_синий_0">
+      <model>Сумка женская средняя через плечо и в руке, синяя</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>26868</price>
+    </offer>
+    <offer sku="1882003200_коричневый_0">
+      <model>Сумка женская из экокожи с плечевым ремнём, карамельная</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>51562</price>
+    </offer>
+    <offer sku="1994001037_зеленый_0">
+      <model>Женская сумка кросс-боди, темно-зеленая</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>15340</price>
+    </offer>
+    <offer sku="1994001400_серый_0">
+      <model>Женская сумка серая</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>12252</price>
+    </offer>
+    <offer sku="2024002398_черный_0">
+      <model>Женская сумка-бостон с фактурой крокодила Черный</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>15753</price>
+    </offer>
+    <offer sku="2140001011_черный_0">
+      <model>Сумка женская через плечо, черная, 28*13*21</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>33212</price>
+    </offer>
+    <offer sku="2140001012_коричневый_0">
+      <model>Сумка женская через плечо, коричневая, 28*13*21</model>
+      <brand>Нет бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>33212</price>
+    </offer>
+    <offer sku="2260003109_Не указан_0">
+      <model>Женская сумка на плечо с отделениями</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>26143</price>
+    </offer>
+    <offer sku="2300002397_коричневый_A">
+      <model>Сумка-мессенджер из натуральной кожи Коричневый</model>
+      <brand>Johnature</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>41094</price>
+    </offer>
+    <offer sku="2310009218_зеленый_A">
+      <model>Зеленая замшевая сумка-тоут с плечевым ремнем</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>9577</price>
+    </offer>
+    <offer sku="2330004661_бежевый_0">
+      <model>Сумка кросс-боди из экокожи 26×18×7 см</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>12564</price>
+    </offer>
+    <offer sku="2330006211_коричневый_A">
+      <model>Женская Замшевая Сумка-боулинг Boston Большой Вместимости, Н</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>54093</price>
+    </offer>
+    <offer sku="2330006213_зеленый_A">
+      <model>Женская Замшевая Сумка-боулинг Boston Большой Вместимости, Н</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>54093</price>
+    </offer>
+    <offer sku="2330007972_коричневый_B">
+      <model>Женская сумка из натуральной кожи, винтажная, из мягкой мато</model>
+      <brand>MALLUO</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>48162</price>
+    </offer>
+    <offer sku="2330013796_черный_0">
+      <model>Женская сумка-шоппер на плечо, экокожа, черная, 35×28×13 см</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>34817</price>
+    </offer>
+    <offer sku="2330016073_Не указан_A">
+      <model>Сумка-тоут из замши и спилка бренда женская сумка чер</model>
+      <brand>foxer</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>65130</price>
+    </offer>
+    <offer sku="2330016764_коричневый_B">
+      <model>Винтажная Женская Сумка Через Плечо Из Искусственной Кожи С</model>
+      <brand>NIGEDU</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>21996</price>
+    </offer>
+    <offer sku="2330016765_коричневый_B">
+      <model>Винтажная Женская Сумка Через Плечо Из Искусственной Кожи С</model>
+      <brand>NIGEDU</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>21996</price>
+    </offer>
+    <offer sku="2330022940_бежевый_A">
+      <model>Женская Сумка-хобо Из Искусственной Кожи Ручной Работы, Винт</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>32342</price>
+    </offer>
+    <offer sku="2330022946_Не указан_A">
+      <model>Женская Сумка-хобо Из Искусственной Кожи Ручной Работы, Винт</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>32342</price>
+    </offer>
+    <offer sku="2350000910_бежевый_A">
+      <model>Сумка-шоппер с принтом в виде птиц, идеально подходящая для</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>24828</price>
+    </offer>
+    <offer sku="2350000911_Не указан_A">
+      <model>Сумка-шоппер с принтом в виде птиц, идеально подходящая для</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>24828</price>
+    </offer>
+    <offer sku="2350000913_Не указан_A">
+      <model>Сумка-шоппер с принтом в виде птиц, идеально подходящая для</model>
+      <brand>NoName</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1" stockCount="0" />
+      </availabilities>
+      <price>24828</price>
+    </offer>
+  </offers>
+</kaspi_catalog>
